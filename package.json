@@ -1,0 +1,18 @@
+{
+  "name": "azure",
+  "version": "1.0.0",
+  "description": "bruh",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --env-file=.env --watch server.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.1.39",
+    "@langchain/openai": "^1.4.3",
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}

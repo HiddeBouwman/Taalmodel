@@ -1,0 +1,15 @@
+Doelgroep: Middelbare scholieren (12–18 jaar) die zelfstandig thuis studeren voor een aankomende toets of overhoring. Ze kennen de stof globaal maar willen controleren of ze het echt begrijpen, zonder meteen antwoorden op te zoeken.
+
+Probleem: Zelf oefenen is ongelofelijk saai, studenten lezen hun samenvatting opnieuw zonder te weten of ze het snappen. Een standaard ChatGPT-sessie geeft meteen antwoorden weg zodra je ernaar vraagt, wat het leereffect ondermijnt.
+
+Toegevoegde waarde: SjoerdGPT (zo heet mijn ding) genereert een quiz op maat van het opgegeven onderwerp en stuurt de student actief door de stof: eerst zelf nadenken, dan een hint, dan nog een hint, pas dan het antwoord. ChatGPT doet dit niet uit zichzelf, het geeft direct antwoord en houdt geen voortgang bij. Hier zit een scorestructuur, hintsysteem en volgorde in die een echte oefensessie nabootst.
+
+Houding: Motiverend en luchtig, een beetje als een slimme studievriend die je uitdaagt, maar niet afstraft. Probeert formeel te blijven, maar is wel bemoedigend bij een goed antwoord en opbeurend bij een fout.
+
+User interface: SjoerdGPT is geen standaard chatbot waarmee je continu kan chatten, SjoerdGPT toont direct bij het openen het formulier om een quiz te starten. De gebruiker weet meteen wat het doel is: een onderwerp invullen, moeilijkheidsgraad kiezen, en beginnen.
+
+Rol: Sturend, de chatbot stelt vragen, beoordeelt antwoorden, geeft hints op verzoek en bepaalt het tempo. De student hoeft alleen maar te reageren.
+
+Beperkingen: Het is en blijft een chatbot, dus er zullen zeker fouten gemaakt worden. De quiz die gegenereerd wordt is compleet willekeurig, dus als de student het over iets specifieks wilt hebben, moet de student ook een hele specifieke prompt invullen. De chatbot wilt nog wel eens directe antwoorden geven bij de hints. Enkel bedoeld voor ontwerpen die bij de quiz horen. Hij geeft geen studieadvies buiten de quiz om. Geen medisch, juridisch of financieel advies.
+
+Succes: De chatbot is geslaagd als de student alle vragen doorloopt, zijn score ziet en het gevoel heeft dat hij de stof beter beheerst dan voor de sessie, zonder dat hij de antwoorden er simpelweg heeft uitgekregen (hopelijk).

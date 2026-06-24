@@ -1,0 +1,147 @@
+/* Speech bubble tails and small UI tweaks */
+.chat-bubble {
+  position: relative;
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.chat-bubble.user::after {
+  content: "";
+  position: absolute;
+  right: -6px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-width: 6px 0 6px 6px;
+  border-style: solid;
+  border-color: transparent transparent transparent #2563eb; /* blue-600 */
+}
+.chat-bubble.bot::after {
+  content: "";
+  position: absolute;
+  left: -6px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-width: 6px 6px 6px 0;
+  border-style: solid;
+  border-color: transparent #86efac transparent transparent; /* green-300 */
+}
+
+.bot p {
+  margin: 0 0 0.5rem 0;
+}
+.bot ul,
+.bot ol {
+  margin: 0.5rem 0;
+  padding-left: 1.25rem;
+}
+.bot li {
+  margin-bottom: 0.25rem;
+}
+.bot h1,
+.bot h2,
+.bot h3 {
+  margin: 0.5rem 0;
+  font-weight: 600;
+}
+.bot pre {
+  background: #f3f4f6;
+  padding: 0.5rem;
+  border-radius: 0.375rem;
+  overflow: auto;
+}
+.bot code {
+  font-family:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", "Courier New",
+    monospace;
+  background: #f3f4f6;
+  padding: 0.125rem 0.25rem;
+  border-radius: 0.25rem;
+}
+
+/* Improve scrolling experience on mobile */
+main[role="log"] {
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Subtle scrollbar for desktop */
+main::-webkit-scrollbar {
+  width: 8px;
+}
+main::-webkit-scrollbar-thumb {
+  background: rgba(168, 85, 247, 0.3);
+  border-radius: 9999px;
+}
+main::-webkit-scrollbar-thumb:hover {
+  background: rgba(168, 85, 247, 0.5);
+}
+
+/* Step transition animations */
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.quest-step {
+  animation: fadeSlideIn 0.5s ease-out;
+}
+
+/* Progress bar animation */
+@keyframes progressFill {
+  from {
+    width: 0;
+  }
+}
+
+/* Dual-thumb range: thumbs receive pointer events, track does not */
+.dual-range-input {
+  pointer-events: none;
+}
+.dual-range-input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  pointer-events: auto;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #d97706;
+  border: 2px solid #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  cursor: grab;
+}
+.dual-range-input::-webkit-slider-thumb:active {
+  cursor: grabbing;
+}
+.dual-range-input::-moz-range-thumb {
+  pointer-events: auto;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #d97706;
+  border: 2px solid #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  cursor: grab;
+}
+.dual-range-input::-webkit-slider-runnable-track {
+  background: transparent;
+  height: 8px;
+}
+.dual-range-input::-moz-range-track {
+  background: transparent;
+  height: 8px;
+}
